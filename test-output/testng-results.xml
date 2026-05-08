@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T07:01:44 IST" name="Default suite" finished-at="2026-03-20T07:07:02 IST" duration-ms="317630">
+    <groups>
+    </groups>
+    <test started-at="2026-03-20T07:01:44 IST" name="Default test" finished-at="2026-03-20T07:07:02 IST" duration-ms="317630">
+      <class name="com.orangeHRM.test.DummyClass">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.orangeHRM.test.DummyClass@1aafa419]" started-at="2026-03-20T07:01:44 IST" name="setup" finished-at="2026-03-20T07:07:01 IST" duration-ms="317156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="dummyTest()[pri:0, instance:com.orangeHRM.test.DummyClass@1aafa419]" started-at="2026-03-20T07:07:01 IST" name="dummyTest" finished-at="2026-03-20T07:07:01 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dummyTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orangeHRM.test.DummyClass@1aafa419]" started-at="2026-03-20T07:07:02 IST" name="tearDown" finished-at="2026-03-20T07:07:02 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.orangeHRM.test.DummyClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
